@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  serverExternalPackages: ["mysql2", "msedge-tts", "ffmpeg-static", "sharp"],
 };
 
 export default nextConfig;
